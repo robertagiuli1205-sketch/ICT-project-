@@ -1,0 +1,21 @@
+it:
+  - id: q1
+    text: "Il fornitore gestisce software, sistemi o infrastrutture IT per la banca?"
+    type: "boolean"
+    options: ["sì", "no", "non so"]
+  - id: q2
+    text: "Il servizio richiede accesso a dati o sistemi interni della banca?"
+    type: "boolean"
+    options: ["sì", "no", "non so"]
+  - id: q3
+    text: "Un'interruzione del servizio comprometterebbe l'operatività critica verso i clienti o le autorità?"
+    type: "boolean"
+    options: ["sì", "no", "non so"]
+  - id: q4
+    text: "Il fornitore tratta dati finanziari o di portafoglio dei clienti?"
+    type: "boolean"
+    options: ["sì", "no", "non so"]
+  - id: q5
+    text: "Il fornitore eroga un servizio principalmente fisico/logistico, senza componente digitale rilevante?"
+    type: "boolean"
+    options: ["sì", "no", "non so"]
